@@ -1,117 +1,61 @@
 {
-  "ultimo_aggiornamento": "2026-12-01 22:22:10",
+  "ultimo_aggiornamento": "2026-12-03 03:33:52",
   "stazione": {
     "id": "1545",
     "nome": "San Siro",
     "quota_m": 1285
   },
   "diagnosi_meteo": {
-    "stagione": "AUTUNNO",
+    "stagione": "INVERNO",
     "pioggia_30gg": 77.2,
-    "t_max_attuale": 3.5,
-    "t_min_attuale": -1.6,
-    "rh_media_attuale": 77.4,
-    "rh_media_inerzia": 63.8,
-    "vento_max_attuale": 10.6,
+    "t_max_attuale": 8.3,
+    "t_min_attuale": 1.2,
+    "rh_media_attuale": 49.8,
+    "rh_media_inerzia": 62.2,
+    "vento_max_attuale": 24.3,
     "pioggia_oggi": 0.0,
-    "eventi": [
-      {
-        "indice": 61,
-        "data": "2026-10-21",
-        "pioggia": 100.0,
-        "giorni_da_evento": 40,
-        "ritardo": 3,
-        "soglia": 40.0,
-        "smorzamento": 0.09000000000000001,
-        "delta_t_shock": 11.0
-      }
-    ],
+    "eventi": [],
     "rischio_senescenza": false,
-    "evento_rilevato": true,
-    "data_evento": "2026-10-21",
-    "giorni_da_evento": 40,
-    "ritardo_siccita_applicato": 3
+    "evento_rilevato": false
   },
   "zone": [
     {
       "zona": "Camnasco",
       "indice_buttata": 0.0,
-      "t_min_stimata": 1.9,
-      "t_max_stimata": 9.5,
-      "giorni_mancanti_al_picco": -33,
-      "stato": "Blocco freddo",
-      "onde": [
-        {
-          "giorni_mancanti_da_ieri": -33,
-          "indice_picco": 0.0
-        }
-      ]
+      "stato": "Riposo Vegetativo",
+      "giorni_mancanti_al_picco": null,
+      "onde": []
     },
     {
       "zona": "Betulle SE",
       "indice_buttata": 0.0,
-      "t_min_stimata": -1.2,
-      "t_max_stimata": 6.4,
-      "giorni_mancanti_al_picco": -28,
-      "stato": "Blocco freddo",
-      "onde": [
-        {
-          "giorni_mancanti_da_ieri": -28,
-          "indice_picco": 0.0
-        }
-      ]
+      "stato": "Riposo Vegetativo",
+      "giorni_mancanti_al_picco": null,
+      "onde": []
     },
     {
       "zona": "Betulle NE",
       "indice_buttata": 0.0,
-      "t_min_stimata": -0.7,
-      "t_max_stimata": 3.4,
-      "giorni_mancanti_al_picco": -29,
-      "stato": "Blocco freddo",
-      "onde": [
-        {
-          "giorni_mancanti_da_ieri": -29,
-          "indice_picco": 0.0
-        }
-      ]
+      "stato": "Riposo Vegetativo",
+      "giorni_mancanti_al_picco": null,
+      "onde": []
     },
     {
       "zona": "Faggi Ovest",
       "indice_buttata": 0.0,
-      "t_min_stimata": -2.9,
-      "t_max_stimata": 0.2,
-      "giorni_mancanti_al_picco": -25,
-      "stato": "Blocco freddo",
-      "onde": [
-        {
-          "giorni_mancanti_da_ieri": -25,
-          "indice_picco": 0.0
-        }
-      ]
+      "stato": "Riposo Vegetativo",
+      "giorni_mancanti_al_picco": null,
+      "onde": []
     },
     {
       "zona": "Abeti Nord",
       "indice_buttata": 0.0,
-      "t_min_stimata": -4.4,
-      "t_max_stimata": -0.3,
-      "giorni_mancanti_al_picco": -24,
-      "stato": "Blocco freddo",
-      "onde": [
-        {
-          "giorni_mancanti_da_ieri": -24,
-          "indice_picco": 0.0
-        }
-      ]
+      "stato": "Riposo Vegetativo",
+      "giorni_mancanti_al_picco": null,
+      "onde": []
     }
   ],
   "proiezioni_salvate": {
-    "2026-10-28": {
-      "Camnasco": 17.5,
-      "Betulle SE": 0.1,
-      "Betulle NE": 0.4,
-      "Faggi Ovest": 0.0,
-      "Abeti Nord": 0.0
-    },
     "2026-10-30": {
       "Camnasco": 27.8,
       "Betulle SE": 1.5,
@@ -309,6 +253,13 @@
       "Abeti Nord": 0.0
     },
     "2026-12-01": {
+      "Camnasco": 0.0,
+      "Betulle SE": 0.0,
+      "Betulle NE": 0.0,
+      "Faggi Ovest": 0.0,
+      "Abeti Nord": 0.0
+    },
+    "2026-12-03": {
       "Camnasco": 0.0,
       "Betulle SE": 0.0,
       "Betulle NE": 0.0,
@@ -1234,6 +1185,24 @@
       "t_min": -1.6,
       "rh_media": 77.4,
       "vento_max": 10.6
+    },
+    {
+      "data": "2026-12-01",
+      "pioggia_mm": 0.0,
+      "t_media": 1.4,
+      "t_max": 5.3,
+      "t_min": -1.8,
+      "rh_media": 67.8,
+      "vento_max": 13.5
+    },
+    {
+      "data": "2026-12-02",
+      "pioggia_mm": 0.0,
+      "t_media": 3.9,
+      "t_max": 8.3,
+      "t_min": 1.2,
+      "rh_media": 49.8,
+      "vento_max": 24.3
     }
   ]
 }
