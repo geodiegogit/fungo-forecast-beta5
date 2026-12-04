@@ -932,7 +932,16 @@
     "t_media": 3.9,
     "t_max": 8.3,
     "t_min": 1.2,
-    "rh_media": 49.8,
+    "rh_media": 49.7,
     "vento_max": 24.3
+  },
+  {
+    "data": "2026-12-03",
+    "pioggia_mm": 0.0,
+    "t_media": 6.0,
+    "t_max": 10.2,
+    "t_min": 3.4,
+    "rh_media": 31.1,
+    "vento_max": 22.3
   }
 ]
