@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "2026-12-13 18:55:28",
+  "ultimo_aggiornamento": "2026-12-14 20:34:13",
   "stazione": {
     "id": "1545",
     "nome": "San Siro",
@@ -7,12 +7,12 @@
   },
   "diagnosi_meteo": {
     "stagione": "INVERNO",
-    "pioggia_30gg": 43.4,
-    "t_max_attuale": 4.2,
-    "t_min_attuale": -1.0,
-    "rh_media_attuale": 27.6,
-    "rh_media_inerzia": 41.4,
-    "vento_max_attuale": 21.8,
+    "pioggia_30gg": 43.2,
+    "t_max_attuale": 6.7,
+    "t_min_attuale": 1.5,
+    "rh_media_attuale": 25.3,
+    "rh_media_inerzia": 36.2,
+    "vento_max_attuale": 18.2,
     "pioggia_oggi": 0.0,
     "eventi": [],
     "rischio_senescenza": false,
@@ -56,13 +56,6 @@
     }
   ],
   "proiezioni_salvate": {
-    "2026-11-13": {
-      "Camnasco": 29.6,
-      "Betulle SE": 0.0,
-      "Betulle NE": 0.0,
-      "Faggi Ovest": 0.0,
-      "Abeti Nord": 0.0
-    },
     "2026-11-14": {
       "Camnasco": 0.0,
       "Betulle SE": 0.0,
@@ -260,6 +253,13 @@
       "Abeti Nord": 0.0
     },
     "2026-12-13": {
+      "Camnasco": 0.0,
+      "Betulle SE": 0.0,
+      "Betulle NE": 0.0,
+      "Faggi Ovest": 0.0,
+      "Abeti Nord": 0.0
+    },
+    "2026-12-14": {
       "Camnasco": 0.0,
       "Betulle SE": 0.0,
       "Betulle NE": 0.0,
@@ -1293,6 +1293,15 @@
       "t_min": -1.0,
       "rh_media": 27.6,
       "vento_max": 21.8
+    },
+    {
+      "data": "2026-12-13",
+      "pioggia_mm": 0.0,
+      "t_media": 3.0,
+      "t_max": 6.7,
+      "t_min": 1.5,
+      "rh_media": 25.3,
+      "vento_max": 18.2
     }
   ]
 }
