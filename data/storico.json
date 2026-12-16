@@ -1046,10 +1046,10 @@
   {
     "data": "2026-12-15",
     "pioggia_mm": 0.0,
-    "t_media": 8.6,
+    "t_media": 8.2,
     "t_max": 12.4,
-    "t_min": 6.1,
-    "rh_media": 50.6,
+    "t_min": 5.9,
+    "rh_media": 52.6,
     "vento_max": 21.2
   }
 ]
