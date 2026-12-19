@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "2026-12-18 10:24:23",
+  "ultimo_aggiornamento": "2026-12-19 09:55:27",
   "stazione": {
     "id": "1545",
     "nome": "San Siro",
@@ -7,16 +7,30 @@
   },
   "diagnosi_meteo": {
     "stagione": "INVERNO",
-    "pioggia_30gg": 56.4,
-    "t_max_attuale": 5.1,
-    "t_min_attuale": 2.4,
-    "rh_media_attuale": 95.8,
-    "rh_media_inerzia": 64.0,
-    "vento_max_attuale": 16.6,
-    "pioggia_oggi": 14.2,
-    "eventi": [],
+    "pioggia_30gg": 79.8,
+    "t_max_attuale": 2.2,
+    "t_min_attuale": 0.3,
+    "rh_media_attuale": 97.6,
+    "rh_media_inerzia": 79.2,
+    "vento_max_attuale": 24.1,
+    "pioggia_oggi": 23.4,
+    "eventi": [
+      {
+        "indice": 119,
+        "data": "2026-12-18",
+        "pioggia": 37.599999999999994,
+        "giorni_da_evento": 0,
+        "ritardo": 3,
+        "soglia": 40.0,
+        "smorzamento": 0.9,
+        "delta_t_shock": 12.1
+      }
+    ],
     "rischio_senescenza": false,
-    "evento_rilevato": false
+    "evento_rilevato": true,
+    "data_evento": "2026-12-18",
+    "giorni_da_evento": 0,
+    "ritardo_siccita_applicato": 3
   },
   "zone": [
     {
@@ -56,13 +70,6 @@
     }
   ],
   "proiezioni_salvate": {
-    "2026-11-17": {
-      "Camnasco": 0.0,
-      "Betulle SE": 0.0,
-      "Betulle NE": 0.0,
-      "Faggi Ovest": 0.0,
-      "Abeti Nord": 0.0
-    },
     "2026-11-18": {
       "Camnasco": 0.0,
       "Betulle SE": 0.0,
@@ -260,6 +267,13 @@
       "Abeti Nord": 0.0
     },
     "2026-12-18": {
+      "Camnasco": 0.0,
+      "Betulle SE": 0.0,
+      "Betulle NE": 0.0,
+      "Faggi Ovest": 0.0,
+      "Abeti Nord": 0.0
+    },
+    "2026-12-19": {
       "Camnasco": 0.0,
       "Betulle SE": 0.0,
       "Betulle NE": 0.0,
@@ -1338,6 +1352,15 @@
       "t_min": 2.4,
       "rh_media": 95.8,
       "vento_max": 16.6
+    },
+    {
+      "data": "2026-12-18",
+      "pioggia_mm": 23.4,
+      "t_media": 1.4,
+      "t_max": 2.2,
+      "t_min": 0.3,
+      "rh_media": 97.6,
+      "vento_max": 24.1
     }
   ]
 }
