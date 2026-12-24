@@ -1,14 +1,5 @@
 [
   {
-    "data": "2026-08-25",
-    "pioggia_mm": 42.6,
-    "t_media": 15.7,
-    "t_max": 19.7,
-    "t_min": 13.1,
-    "rh_media": 91.3,
-    "vento_max": 22.3
-  },
-  {
     "data": "2026-08-26",
     "pioggia_mm": 0.0,
     "t_media": 17.8,
@@ -1078,5 +1069,14 @@
     "t_min": -0.8,
     "rh_media": 78.0,
     "vento_max": 20.5
+  },
+  {
+    "data": "2026-12-23",
+    "pioggia_mm": 0.0,
+    "t_media": 2.5,
+    "t_max": 5.7,
+    "t_min": 0.0,
+    "rh_media": 58.2,
+    "vento_max": 23.6
   }
 ]

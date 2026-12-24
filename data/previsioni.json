@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "2026-12-23 11:16:05",
+  "ultimo_aggiornamento": "2026-12-24 11:15:13",
   "stazione": {
     "id": "1545",
     "nome": "San Siro",
@@ -8,28 +8,28 @@
   "diagnosi_meteo": {
     "stagione": "INVERNO",
     "pioggia_30gg": 139.2,
-    "t_max_attuale": 4.8,
-    "t_min_attuale": -0.8,
-    "rh_media_attuale": 78.0,
-    "rh_media_inerzia": 90.4,
-    "vento_max_attuale": 20.5,
-    "pioggia_oggi": 1.6,
+    "t_max_attuale": 5.7,
+    "t_min_attuale": 0.0,
+    "rh_media_attuale": 58.2,
+    "rh_media_inerzia": 80.3,
+    "vento_max_attuale": 23.6,
+    "pioggia_oggi": 0.0,
     "eventi": [
       {
-        "indice": 115,
+        "indice": 114,
         "data": "2026-12-18",
         "pioggia": 37.599999999999994,
-        "giorni_da_evento": 4,
+        "giorni_da_evento": 5,
         "ritardo": 3,
         "soglia": 40.0,
-        "smorzamento": 0.9,
+        "smorzamento": 0.675,
         "delta_t_shock": 12.4
       }
     ],
     "rischio_senescenza": false,
     "evento_rilevato": true,
     "data_evento": "2026-12-18",
-    "giorni_da_evento": 4,
+    "giorni_da_evento": 5,
     "ritardo_siccita_applicato": 3
   },
   "zone": [
@@ -70,13 +70,6 @@
     }
   ],
   "proiezioni_salvate": {
-    "2026-11-22": {
-      "Camnasco": 0.0,
-      "Betulle SE": 0.0,
-      "Betulle NE": 0.0,
-      "Faggi Ovest": 0.0,
-      "Abeti Nord": 0.0
-    },
     "2026-11-23": {
       "Camnasco": 0.0,
       "Betulle SE": 0.0,
@@ -279,18 +272,16 @@
       "Betulle NE": 0.0,
       "Faggi Ovest": 0.0,
       "Abeti Nord": 0.0
+    },
+    "2026-12-24": {
+      "Camnasco": 0.0,
+      "Betulle SE": 0.0,
+      "Betulle NE": 0.0,
+      "Faggi Ovest": 0.0,
+      "Abeti Nord": 0.0
     }
   },
   "storico_completo": [
-    {
-      "data": "2026-08-25",
-      "pioggia_mm": 42.6,
-      "t_media": 15.7,
-      "t_max": 19.7,
-      "t_min": 13.1,
-      "rh_media": 91.3,
-      "vento_max": 22.3
-    },
     {
       "data": "2026-08-26",
       "pioggia_mm": 0.0,
@@ -1361,6 +1352,15 @@
       "t_min": -0.8,
       "rh_media": 78.0,
       "vento_max": 20.5
+    },
+    {
+      "data": "2026-12-23",
+      "pioggia_mm": 0.0,
+      "t_media": 2.5,
+      "t_max": 5.7,
+      "t_min": 0.0,
+      "rh_media": 58.2,
+      "vento_max": 23.6
     }
   ]
 }
